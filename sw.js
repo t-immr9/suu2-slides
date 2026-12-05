@@ -4,7 +4,7 @@
    ・ページを開いたら、科目の全スライドを裏で1つずつ取って保存する（まだ開いていない回もオフラインで開けるように）。
      中身が変わったものだけ取り直す（ハッシュで判断）。 */
 const NS = "suu2-slides";
-const VERSION = "f24ef00f7e60";
+const VERSION = "0ad6e1365f6d";
 const FILES = {
  "index.html": "000191837b7b",
  "exp-log/5-1_shisuu-housoku.html": "d8bb151422fd",
@@ -38,20 +38,20 @@ const FILES = {
  "exp-log/katex/fonts/KaTeX_Size3-Regular.woff2": "19a7caadfb66",
  "exp-log/katex/fonts/KaTeX_Size4-Regular.woff2": "9bed17fb92f2",
  "exp-log/katex/fonts/KaTeX_Typewriter-Regular.woff2": "7a08883fffc6",
- "calculus/6-1_heikin-henkaritsu.html": "ae1c6f5f1908",
- "calculus/6-2_doukansuu.html": "f0bc5ed164a6",
+ "calculus/6-1_heikin-henkaritsu.html": "c112db2b4dde",
+ "calculus/6-2_doukansuu.html": "b961412500d7",
  "calculus/6-3_iroiro-bibun.html": "92e779cf6d41",
- "calculus/6-4_sessen.html": "c0e48ebe8c28",
- "calculus/6-5_zougen.html": "166f7a2ade00",
- "calculus/6-6_kyokudai-kyokushou.html": "02d3496fc1e3",
- "calculus/6-7_saidai-saishou.html": "91ddec0f8b0f",
- "calculus/6-8_houteishiki-futoushiki.html": "09401c0e4c48",
+ "calculus/6-4_sessen.html": "db1886422fdd",
+ "calculus/6-5_zougen.html": "681c4a5d029a",
+ "calculus/6-6_kyokudai-kyokushou.html": "495e8b95bbb8",
+ "calculus/6-7_saidai-saishou.html": "212028f5bfd9",
+ "calculus/6-8_houteishiki-futoushiki.html": "4e4e4e233677",
  "calculus/6-s1_setsumatsu-bibun.html": "cbac28ced5d8",
- "calculus/6-9_futeisekibun.html": "9f738282edd7",
- "calculus/6-10_futeisekibun-keisan.html": "0bdb645d882a",
- "calculus/6-11_teisekibun.html": "05ede18607e1",
- "calculus/6-12_teisekibun-seishitsu.html": "235459e87fd7",
- "calculus/6-13_menseki.html": "1d016f5c46e2",
+ "calculus/6-9_futeisekibun.html": "4b513b57f1c0",
+ "calculus/6-10_futeisekibun-keisan.html": "e8839d08b244",
+ "calculus/6-11_teisekibun.html": "8591f37b530e",
+ "calculus/6-12_teisekibun-seishitsu.html": "1e8a0841fe26",
+ "calculus/6-13_menseki.html": "b4135e3542f3",
  "calculus/6-k_kenkyu-3ji-menseki.html": "927b213f068f",
  "calculus/6-f_furikaeri-sekibun.html": "b2361220e4f2",
  "calculus/6-s2_setsumatsu-sekibun.html": "1b702d9c35e3",
