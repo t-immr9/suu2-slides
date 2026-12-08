@@ -4,7 +4,7 @@
    ・ページを開いたら、科目の全スライドを裏で1つずつ取って保存する（まだ開いていない回もオフラインで開けるように）。
      中身が変わったものだけ取り直す（ハッシュで判断）。 */
 const NS = "suu2-slides";
-const VERSION = "2520c184f599";
+const VERSION = "485263ab9a4b";
 const FILES = {
  "index.html": "000191837b7b",
  "exp-log/5-1_shisuu-housoku.html": "d8bb151422fd",
@@ -41,20 +41,20 @@ const FILES = {
  "calculus/6-1_heikin-henkaritsu.html": "038ad52f2d4a",
  "calculus/6-2_doukansuu.html": "d5eaa60c7cef",
  "calculus/6-3_iroiro-bibun.html": "afe60b66e819",
- "calculus/6-4_sessen.html": "dd7d247878c2",
+ "calculus/6-4_sessen.html": "3a37b5302251",
  "calculus/6-5_zougen.html": "8d02f2ea36a1",
- "calculus/6-6_kyokudai-kyokushou.html": "0a1e4cad7938",
- "calculus/6-7_saidai-saishou.html": "f9aa6c520fcd",
- "calculus/6-8_houteishiki-futoushiki.html": "03b3f443f427",
- "calculus/6-s1_setsumatsu-bibun.html": "bcebdc187ed0",
- "calculus/6-9_futeisekibun.html": "677ad222168d",
+ "calculus/6-6_kyokudai-kyokushou.html": "6a0f48f8d7c2",
+ "calculus/6-7_saidai-saishou.html": "2a96e4eef52a",
+ "calculus/6-8_houteishiki-futoushiki.html": "7469a33b08ff",
+ "calculus/6-s1_setsumatsu-bibun.html": "9f8b61f3916d",
+ "calculus/6-9_futeisekibun.html": "0db471b6ea76",
  "calculus/6-10_futeisekibun-keisan.html": "1655ff45622b",
- "calculus/6-11_teisekibun.html": "bbbda1c42e90",
- "calculus/6-12_teisekibun-seishitsu.html": "281abf0ac972",
- "calculus/6-13_menseki.html": "a67ad914e566",
- "calculus/6-k_kenkyu-3ji-menseki.html": "bbd0aa00522b",
+ "calculus/6-11_teisekibun.html": "b7c9c05f280b",
+ "calculus/6-12_teisekibun-seishitsu.html": "29b11f92d2a9",
+ "calculus/6-13_menseki.html": "c8aa27876642",
+ "calculus/6-k_kenkyu-3ji-menseki.html": "b18918141855",
  "calculus/6-f_furikaeri-sekibun.html": "699086e0f2b9",
- "calculus/6-s2_setsumatsu-sekibun.html": "c561a47e3cf8",
+ "calculus/6-s2_setsumatsu-sekibun.html": "7bb57daad87e",
  "calculus/katex/katex.min.css": "3f94e1b737ae",
  "calculus/katex/katex.min.js": "4881bfc93aaf",
  "calculus/katex/fonts/KaTeX_AMS-Regular.woff2": "34494743736f",
