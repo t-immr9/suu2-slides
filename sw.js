@@ -4,7 +4,7 @@
    ・ページを開いたら、科目の全スライドを裏で1つずつ取って保存する（まだ開いていない回もオフラインで開けるように）。
      中身が変わったものだけ取り直す（ハッシュで判断）。 */
 const NS = "suu2-slides";
-const VERSION = "485263ab9a4b";
+const VERSION = "0bc27ca42190";
 const FILES = {
  "index.html": "000191837b7b",
  "exp-log/5-1_shisuu-housoku.html": "d8bb151422fd",
@@ -38,11 +38,11 @@ const FILES = {
  "exp-log/katex/fonts/KaTeX_Size3-Regular.woff2": "19a7caadfb66",
  "exp-log/katex/fonts/KaTeX_Size4-Regular.woff2": "9bed17fb92f2",
  "exp-log/katex/fonts/KaTeX_Typewriter-Regular.woff2": "7a08883fffc6",
- "calculus/6-1_heikin-henkaritsu.html": "038ad52f2d4a",
+ "calculus/6-1_heikin-henkaritsu.html": "4f23dfe1ca77",
  "calculus/6-2_doukansuu.html": "d5eaa60c7cef",
  "calculus/6-3_iroiro-bibun.html": "afe60b66e819",
  "calculus/6-4_sessen.html": "3a37b5302251",
- "calculus/6-5_zougen.html": "8d02f2ea36a1",
+ "calculus/6-5_zougen.html": "6cafb5643984",
  "calculus/6-6_kyokudai-kyokushou.html": "6a0f48f8d7c2",
  "calculus/6-7_saidai-saishou.html": "2a96e4eef52a",
  "calculus/6-8_houteishiki-futoushiki.html": "7469a33b08ff",
