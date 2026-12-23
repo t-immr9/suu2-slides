@@ -4,7 +4,7 @@
    ・ページを開いたら、科目の全スライドを裏で1つずつ取って保存する（まだ開いていない回もオフラインで開けるように）。
      中身が変わったものだけ取り直す（ハッシュで判断）。 */
 const NS = "suu2-slides";
-const VERSION = "0bc27ca42190";
+const VERSION = "e24724d6fb4d";
 const FILES = {
  "index.html": "000191837b7b",
  "exp-log/5-1_shisuu-housoku.html": "d8bb151422fd",
@@ -43,7 +43,7 @@ const FILES = {
  "calculus/6-3_iroiro-bibun.html": "afe60b66e819",
  "calculus/6-4_sessen.html": "3a37b5302251",
  "calculus/6-5_zougen.html": "6cafb5643984",
- "calculus/6-6_kyokudai-kyokushou.html": "6a0f48f8d7c2",
+ "calculus/6-6_kyokudai-kyokushou.html": "89047679030b",
  "calculus/6-7_saidai-saishou.html": "2a96e4eef52a",
  "calculus/6-8_houteishiki-futoushiki.html": "7469a33b08ff",
  "calculus/6-s1_setsumatsu-bibun.html": "9f8b61f3916d",
